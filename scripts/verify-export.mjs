@@ -76,3 +76,9 @@ for (const { slug } of JSON.parse(read("src/data/held-logos.json"))) {
 assert(!existsSync("out/logo/man.html") && !existsSync("out/logo/xpeng-black.html"));
 assert(read("out/_redirects").includes("/logo/xpeng-black /logo/xpeng 301"));
 console.log(`Checked ${routes.size} URLs and ${details.size} unique, reachable logo pages.`);
+
+// Keep active pages static and prevent a restored listing from being masked.
+const retired = JSON.parse(read("out/_routes.json")).include;
+const held = JSON.parse(read("src/data/held-logos.json"));
+assert.deepEqual(retired.sort(), ["/logo/man", ...held.map(({ slug }) => "/logo/" + slug)].sort());
+assert(retired.every(path => !routes.has(path)) && existsSync("out/404.html"));
