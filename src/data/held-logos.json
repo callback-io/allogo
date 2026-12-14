@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "awesome-emoji",
+    "name": "Awesome Emoji",
+    "website": "https://www.awesome-emoji.org/",
+    "fileType": "svg",
+    "reason": "Unverified attribution. Identical to emojisearch and the listed site does not resolve."
+  },
+  {
+    "slug": "nextcloud",
+    "name": "Nextcloud",
+    "website": "https://nextcloud.com/",
+    "fileType": "svg",
+    "reason": "SVG contains styles only. Needs verified artwork."
+  },
+  {
+    "slug": "packet",
+    "name": "Packet",
+    "website": "https://www.packet.com/",
+    "fileType": "svg",
+    "reason": "SVG contains styles only. Needs verified artwork."
+  }
+]

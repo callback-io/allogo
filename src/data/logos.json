@@ -229,7 +229,7 @@
   },
   {
     "slug": "adobe-incopy",
-    "name": "Adobe Incopy",
+    "name": "Adobe InCopy",
     "website": "https://www.adobe.com/products/incopy.html",
     "fileType": "svg"
   },
@@ -1635,12 +1635,6 @@
     "slug": "awesome",
     "name": "Awesome",
     "website": "https://github.com/sindresorhus/awesome",
-    "fileType": "svg"
-  },
-  {
-    "slug": "awesome-emoji",
-    "name": "Awesome Emoji",
-    "website": "https://www.awesome-emoji.org/",
     "fileType": "svg"
   },
   {
@@ -3386,7 +3380,7 @@
     "slug": "chevrolet-png",
     "name": "Chevrolet",
     "website": "https://www.chevrolet.com/",
-    "fileType": "png"
+    "fileType": "avif"
   },
   {
     "slug": "chimebank",
@@ -6019,7 +6013,7 @@
     "slug": "fangchengbao",
     "name": "fangchengbao",
     "website": "https://www.fangchengbao.com/",
-    "fileType": "png"
+    "fileType": "webp"
   },
   {
     "slug": "fastapi",
@@ -6077,7 +6071,7 @@
   },
   {
     "slug": "federalreserve",
-    "name": "Federalreserve",
+    "name": "Federal Reserve",
     "website": "https://www.federalreserve.gov/",
     "fileType": "svg"
   },
@@ -8365,7 +8359,7 @@
     "slug": "holden",
     "name": "Holden",
     "website": "https://www.holden.com.au/",
-    "fileType": "png"
+    "fileType": "avif"
   },
   {
     "slug": "homebrew",
@@ -9079,7 +9073,7 @@
     "slug": "jeep",
     "name": "Jeep",
     "website": "https://www.jeep.com/",
-    "fileType": "png"
+    "fileType": "avif"
   },
   {
     "slug": "jekyll",
@@ -10009,7 +10003,7 @@
     "slug": "logi",
     "name": "Logitech",
     "website": "https://www.logitech.com/",
-    "fileType": "png"
+    "fileType": "webp"
   },
   {
     "slug": "logicmonitor",
@@ -10177,7 +10171,7 @@
     "slug": "mahindra",
     "name": "Mahindra",
     "website": "http://www.mahindra.com",
-    "fileType": "png"
+    "fileType": "webp"
   },
   {
     "slug": "mail-ru",
@@ -10219,12 +10213,6 @@
     "slug": "malinajs",
     "name": "Malinajs",
     "website": "https://github.com/malinajs/malinajs",
-    "fileType": "svg"
-  },
-  {
-    "slug": "man",
-    "name": "MAN, Toyota",
-    "website": "https://www.toyotacz.com/",
     "fileType": "svg"
   },
   {
@@ -11344,12 +11332,6 @@
     "fileType": "svg"
   },
   {
-    "slug": "nextcloud",
-    "name": "Nextcloud",
-    "website": "https://nextcloud.com/",
-    "fileType": "svg"
-  },
-  {
     "slug": "nextdnsio",
     "name": "Nextdnsio",
     "website": "https://nextdns.io/",
@@ -12046,12 +12028,6 @@
     "fileType": "svg"
   },
   {
-    "slug": "packet",
-    "name": "Packet",
-    "website": "https://www.packet.com/",
-    "fileType": "svg"
-  },
-  {
     "slug": "pagekit",
     "name": "Pagekit",
     "website": "https://pagekit.com/",
@@ -12325,7 +12301,7 @@
     "slug": "peugeot",
     "name": "Peugeot",
     "website": "https://www.peugeot.com/",
-    "fileType": "png"
+    "fileType": "avif"
   },
   {
     "slug": "phalcon",
@@ -13165,7 +13141,7 @@
     "slug": "qwen",
     "name": "Qwen",
     "website": "https://qwen.ai/",
-    "fileType": "png"
+    "fileType": "avif"
   },
   {
     "slug": "qwik",
@@ -13219,7 +13195,7 @@
     "slug": "ram",
     "name": "Ram",
     "website": "https://www.ramtrucks.com/",
-    "fileType": "jpg"
+    "fileType": "webp"
   },
   {
     "slug": "ramda",
@@ -15981,6 +15957,12 @@
     "fileType": "svg"
   },
   {
+    "slug": "toyota-czech",
+    "name": "Toyota Motor Manufacturing Czech Republic",
+    "website": "https://www.toyotacz.com/",
+    "fileType": "svg"
+  },
+  {
     "slug": "traackr",
     "name": "Traackr",
     "website": "http://traackr.com/",
@@ -16517,7 +16499,10 @@
     "slug": "vargrea",
     "name": "VARGREA",
     "category": "Jewellery",
-    "tags": ["retail", "ecommerce"],
+    "tags": [
+      "retail",
+      "ecommerce"
+    ],
     "website": "https://vargrea.com/",
     "fileType": "svg"
   },
@@ -17524,15 +17509,13 @@
   },
   {
     "slug": "xpeng",
-    "name": "Xpeng",
+    "name": "XPeng",
     "website": "https://www.xiaopeng.com/",
-    "fileType": "svg"
-  },
-  {
-    "slug": "xpeng-black",
-    "name": "Xpeng Black",
-    "website": "https://www.xpeng.com/",
-    "fileType": "svg"
+    "fileType": "svg",
+    "tags": [
+      "xpeng-black",
+      "XPeng Black"
+    ]
   },
   {
     "slug": "xpeng-white",

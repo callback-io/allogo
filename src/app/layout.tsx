@@ -107,7 +107,7 @@ export default function RootLayout({
             `,
           }}
         />
-        {/* JSON-LD Structured Data for Sitelinks Searchbox */}
+        {/* Website identity */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -117,21 +117,13 @@ export default function RootLayout({
               url: `${SITE_URL}/`,
               name: "Allogo",
               description: "SVG Logos for Developers",
-              potentialAction: {
-                "@type": "SearchAction",
-                target: {
-                  "@type": "EntryPoint",
-                  urlTemplate: `${SITE_URL}/?q={search_term_string}`,
-                },
-                "query-input": "required name=search_term_string",
-              },
             }),
           }}
         />
         <ThemeProvider>
           <div className="flex flex-col h-full">
             <Header />
-            <main id="main-content" className="flex-1 overflow-y-auto scroll-smooth relative">
+            <main id="main-content" className="flex-1 overflow-y-auto relative">
               {children}
             </main>
             <Footer />

@@ -23,7 +23,7 @@ export function LogoCard({ logo, logoSize = "medium" }: LogoCardProps) {
   const [isLoaded, setIsLoaded] = useState(false);
 
   return (
-    <Link href={`/logo/${logo.slug}`}>
+    <Link prefetch={false} href={`/logo/${logo.slug}`}>
       <div
         className={`group rounded-xl ${padding} flex flex-col items-center justify-center transition-all duration-200 cursor-pointer hover:-translate-y-1 bg-white dark:bg-neutral-900 shadow-lg shadow-neutral-200/60 dark:shadow-black/40 hover:shadow-xl hover:shadow-neutral-300/60 dark:hover:shadow-black/60 h-full`}
       >

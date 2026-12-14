@@ -33,7 +33,7 @@ export function SearchInput({
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 20 }}
+      initial={false}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, ease: "easeOut" }}
       className="w-full max-w-2xl mx-auto"
@@ -65,6 +65,7 @@ export function SearchInput({
         {/* Clear Button */}
         {value && (
           <button
+            aria-label="Clear search"
             onClick={() => {
               setValue("");
               onSearch("");
