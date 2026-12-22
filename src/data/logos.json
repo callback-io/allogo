@@ -720,6 +720,14 @@
     "fileType": "svg"
   },
   {
+    "slug": "anriku",
+    "name": "Anriku",
+    "category": "Consulting",
+    "tags": ["cloud", "data engineering"],
+    "website": "https://anriku.com",
+    "fileType": "svg"
+  },
+  {
     "slug": "ansi",
     "name": "Ansi",
     "website": "https://www.ansi.org/",
